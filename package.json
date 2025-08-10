@@ -1,0 +1,14 @@
+{
+  "name": "lab_7",
+  "version": "1.0.0",
+  "description": "Library Management API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["library", "api", "nodejs"],
+  "author": "sharon",
+  "license": "MIT"
+}
